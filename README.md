@@ -42,7 +42,7 @@
 
 - **Peaceful by Default (`/pvp`)** — PvP starts **OFF** so builders and grinders stay safe; toggle `/pvp on` whenever you want action.
 - **Smart Back System (`/backs` & `/dback`)** — Saves your teleport history across restarts and keeps your **Last Death** location separate.
-- **Play-to-Earn Progression** — Earn Playtime Points to unlock **Knight**, **Paladin**, and **Prime** ranks in `/menu pointshop`.
+- **Play-to-Earn Progression** — Earn Playtime Points to unlock **Nova**, **Paladin**, and **Prime** ranks in `/menu pointshop`.
 - **Quality of Life Built In** — `/itemlock` anti-drop shield, `/xpbottle`, `/condense`, `/cf` zero-tax coinflips, `/sit`, and `[item]` chat flex.
 
 ---
