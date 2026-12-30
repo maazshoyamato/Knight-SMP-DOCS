@@ -6,7 +6,7 @@
 
 [![Java & Bedrock](https://img.shields.io/badge/Platform-Java_%26_Bedrock-00D6FF?style=for-the-badge)]()
 [![Currency](https://img.shields.io/badge/Economy-INR_(₹)-55FF88?style=for-the-badge)]()
-[![Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge)]([DISCORD_INVITE_LINK])
+[![Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge)]([httos://discord.gg/JchVpyGyhf])
 [![Store](https://img.shields.io/badge/Server-Store-FFD900?style=for-the-badge)]([STORE_LINK])
 
 </div>
@@ -17,8 +17,8 @@
 
 | Platform | Server Address | Port | Version |
 | :--- | :--- | :--- | :--- |
-| **Java Edition** | `[PLAY.YOURSERVER.COM]` | Default (`25565`) | `[1.21.x]` |
-| **Bedrock Edition** | `[PLAY.YOURSERVER.COM]` | `[19132]` | Latest |
+| **Java Edition** | `play.knightsmp.in` | Default (`25565`) | `[26.x]` ViaBackwards Included |
+| **Bedrock Edition** | `play.knightsmp.in` | Default (`19132`) | Latest Preferred |
 
 > [!TIP]
 > New here? Open **`/ess`** for the Extras Hub, **`/menu`** for the main server menu, and **`/settings`** to customize chat alerts and toggles.
