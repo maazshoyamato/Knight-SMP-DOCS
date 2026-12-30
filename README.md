@@ -2,7 +2,7 @@
 
 # ⚔️ KNIGHTS SMP — OFFICIAL DOCS
 
-**Balanced Survival · INR (`₹`) Economy · Consent-Based PvP · Zero-P2W Progression**
+**Balanced Survival · INR (`₹`) Economy · Consent-Based PvP · Both (Zero & P2W) Progression**
 
 [![Java & Bedrock](https://img.shields.io/badge/Platform-Java_%26_Bedrock-00D6FF?style=for-the-badge)]()
 [![Currency](https://img.shields.io/badge/Economy-INR_(₹)-55FF88?style=for-the-badge)]()
@@ -31,7 +31,7 @@
 | :--- | :--- |
 | 🚀 [**Getting Started**](docs/getting-started.md) | First 5 minutes, `/pvp` safety, `/backs` history, `/itemlock`, and `/settings` |
 | ⌨️ [**Command Directory**](docs/commands.md) | Every player command organized by category |
-| 👑 [**Ranks & Perks**](docs/ranks.md) | Full **Default → Knight → Paladin → Prime → Prime+** breakdown & cooldowns |
+| 👑 [**Ranks & Perks**](docs/ranks.md) | Full **Default → Nova → Paladin → Prime → Prime+** breakdown & cooldowns |
 | 💰 [**Economy & Trading**](docs/economy.md) | INR (`₹`) shop balance, `/ah`, `/trade`, `/bounty`, `/cf` Coinflip, and Points |
 | 🎁 [**Crates & Events**](docs/crates.md) | Normal, Keyall, Gold, and Limited Luck Event Crates at Spawn |
 | 📜 [**Rules & FAQ**](docs/rules-faq.md) | Server rules, 10s Combat Tag behavior, and quick fixes |
