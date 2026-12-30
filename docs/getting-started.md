@@ -11,11 +11,11 @@ Welcome to **Knights SMP**. Here is everything you need in your first 5 minutes 
 2. **`/rtp`** — Teleport into the wild and pick a spot for your base.
 3. **`/sethome`** — Lock in your home point so you can always get back with `/home`.
 4. **`/ess`** — Open the **Extras Hub** for quick-click access to PvP, Coinflip, Condense, Item Lock, and cosmetics.
-5. **`/settings`** — Mute noisy broadcasts, toggle TPA/DM requests, or control mob/phantom settings.
+5. **`/menu settings`** — Mute noisy broadcasts, toggle TPA/DM requests, or control mob/phantom settings.
 
 ## 2. Staying Safe (PvP & Gear Protection)
 - **PvP is OFF by default.** Nobody can hit you in survival unless **both** players have `/pvp on`.
-  - Use `/pvp on` or `/pvp off` to switch *(30s cooldown; locked during a 10-second combat tag)*.
+  - Use `/pvp on` or `/pvp off` or `/pvp` to switch *(30s cooldown; locked during a 10-second combat tag)*.
   - Dedicated **Duels / Arena** worlds always allow PvP regardless of your toggle.
 - **Protect Rare Items with `/itemlock`:** Hold your best sword, pickaxe, or Event Relic and run `/itemlock`. You can no longer accidentally hit `Q` and drop it into lava or onto Spawn floor. Run `/itemlock` again to unlock it.
 - **Never Lose a Death Spot:** If you die, run **`/dback`** to return to your exact last death location, or **`/backs`** to browse your saved teleport history.
