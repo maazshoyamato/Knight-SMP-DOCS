@@ -4,14 +4,14 @@
 
 # 👑 Ranks & Perks
 
-**Knight**, **Paladin**, and **Prime** can be earned through gameplay using Playtime Points in **`/menu pointshop`**. **Prime+** is our store-exclusive endgame rank.
+**Nova**, **Paladin**, and **Prime** can be earned through gameplay using Playtime Points in **`/menu pointshop`**. **Prime+** is our store-exclusive endgame rank.
 
 > [!NOTE]
 > Draft values marked `[TBD]` will be filled in with exact live server numbers soon.
 
 ## 📊 Rank Comparison Table
 
-| Perk / Limit | Default | Knight | Paladin | Prime | Prime+ *(Store)* |
+| Perk / Limit | Default | Nova | Paladin | Prime | Prime+ *(Store)* |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **How to Get** | Free | Pointshop | Pointshop | Pointshop | [Store]([STORE_LINK]) |
 | **Homes (`/sethome`)** | `[TBD]` | `[TBD]` | `[TBD]` | **7** | **10** |
@@ -55,7 +55,7 @@
 - **All 10 Portable Utilities** including **`/enchant`**
 - **0s Warmup & 0s Cooldown** on `/back` & `/dback`, plus instant `/rtp` and `/tpa`
 - **`/feed`** *(30s)* · **`/smelt`** *(30s)* · **`/repair`** *(60s)* · **`/heal`** *(90s)* · **`/near`** *(300m)*
-- Includes **every Knight, Paladin, and Prime perk** automatically.
+- Includes **every Nova, Paladin, and Prime perk** automatically.
 
 ---
 
