@@ -23,6 +23,7 @@
 | **AH Slots (`/ah`)** | **Base** | **4** | **5** | **7** | **25** | **6** | **12** | **20** |
 | **Trash Filter (`/filter`)** | **—** | **3** | **6** | **12** | **∞** | **3** | **12** | **∞** |
 | **Daily Sellwand** | **1.0×** *(10)* | **1.1×** *(20)* | **1.35×** *(35)* | **1.6×** *(50)* | **2.0×** *(100)* | **1.1×** *(20)* | **1.6×** *(50)* | **1.6×** *(50)* |
+| **Rank Crate Access** | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **KeyAll Multiplier** | **1×** | **1×** | **1×** | **2×** | **2×** | **2×** | **2×** | **3×** |
 | **Flight** | **TempFly** | **TempFly** | **TempFly** | **TempFly** *(-20–50%)* | **Unlimited** | **TempFly** *(-20–50%)* | **TempFly** *(-20–50%)* | **Unlimited** |
 | **Kit** | **Base** | **`/kit nova`** | **`/kit paladin`** | **`/kit prime`** | **`/kit primeplus`** | **`/kit creator`** | **`/kit creator`** | **`/kit partner`** |
@@ -31,15 +32,15 @@
 
 ## 🎁 Daily Sellwand & Daily Rewards
 
-Every `/daily` claim grants a Sellwand scaled to your rank. **Prime** and **Prime+** also unlock extra daily INR, Points, Claim Blocks, Fly time, and Crate Keys.
+Every `/daily` claim grants a Sellwand scaled to your rank. **Prime** and **Prime+** also unlock extra daily INR, Points, Claim Blocks, Fly time, and Crate Keys — including a **weekly Rank Key on Day 7**.
 
 | Rank | Daily Sellwand | Multiplier | Uses | Extra Daily Bonus |
 | :--- | :--- | :---: | :---: | :--- |
 | **Player** | Normal Sellwand | **1.0×** | 10 | Base daily calendar |
 | **Nova** | Nova Sellwand | **1.1×** | 20 | — |
 | **Paladin** | Paladin Sellwand | **1.35×** | 35 | — |
-| **Prime** | Prime Sellwand | **1.6×** | 50 | Prime Daily Bonus: extra INR, Points, Claims, Fly & Keys |
-| **Prime+** | Prime+ Sellwand | **2.0×** | 100 | Prime+ Daily Bonus: up to **+₹12,000**, **+250 Points**, **+30m Fly** & **+1× Gold Key** on Day 7 |
+| **Prime** | Prime Sellwand | **1.6×** | 50 | Prime Daily Bonus: extra INR, Points, Claims, Fly & Keys *(Day 7: **+₹5,000**, **+100 Pts**, **+15m Fly**, **+1× Special Key** & **+1× Rank Key**)* |
+| **Prime+** | Prime+ Sellwand | **2.0×** | 100 | Prime+ Daily Bonus: up to **+₹12,000**, **+250 Points**, **+30m Fly**, **+1× Gold Key** & **+1× Rank Key** on Day 7 |
 | **Clipper** | Nova Sellwand | **1.1×** | 20 | — |
 | **Media** | Prime Sellwand | **1.6×** | 50 | — |
 | **Partner** | Prime Sellwand | **1.6×** | 50 | — *(2.0× wand stays Prime+-exclusive)* |
@@ -81,12 +82,12 @@ Every `/daily` claim grants a Sellwand scaled to your rank. **Prime** and **Prim
 ### 📦 Maxed Storage & Limits
 - **10** Homes *(+ colored home names)* · **15** Vaults (`/pv`) · **15** Warps (`/pwarp`)
 - **25** Auction House Slots (`/ah`) · **∞** `/filter` Slots
-- **2× KeyAll** · **Unlimited Flight**
+- **2× KeyAll** · **Unlimited Flight** · **Rank Crate Access**
 
 ### ⚔️ Exclusive Kit & Daily Rewards
 - **`/kit primeplus`** — Over-Max Netherite Kit: Full Netherite Armor *(Protection V, Unbreaking IV, Mending)* + Over-Max Netherite Sword, Pickaxe, Axe & Shovel.
 - **Prime+ Sellwand** — **2.0×** multiplier · **100** uses on every `/daily` claim.
-- **Prime+ Daily Bonus** — up to **+₹12,000**, **+250 Points**, **+30m Fly** & **+1× Gold Key** on Day 7.
+- **Prime+ Daily Bonus** — up to **+₹12,000**, **+250 Points**, **+30m Fly**, **+1× Gold Key** & **+1× Rank Key** on Day 7.
 
 ### ✨ Prime+ Exclusives & Maxed Speed
 - **Portable `/enchant`** — strictly Prime+ exclusive.
@@ -103,17 +104,17 @@ Every `/daily` claim grants a Sellwand scaled to your rank. **Prime** and **Prim
 ### Clipper — Creator Tier 1 *(inherits Nova)*
 - **Slots:** 4 Homes · 4 Vaults · 4 Player Warps · 6 AH Listings · 3 Filter Slots
 - **Daily:** 1× Nova Sellwand *(1.1× · 20 uses)* on every `/daily`
-- **Perks:** `/kit creator` · TempFly Discount *(20–50% off)* · 2× KeyAll · `/msg` cooldown bypass + colored messages
+- **Perks:** `/kit creator` · Rank Crate access · TempFly Discount *(20–50% off)* · 2× KeyAll · `/msg` cooldown bypass + colored messages
 
 ### Media — Creator Tier 2 *(inherits Prime)*
 - **Slots:** 8 Homes *(+ colored home names)* · 8 Vaults · 8 Player Warps · 12 AH Listings · 12 Filter Slots
 - **Daily:** 1× Prime Sellwand *(1.6× · 50 uses)* on every `/daily`
-- **Perks:** `/kit creator` · `/tpahere` *(pull viewers into shoots/events)* · Unlimited `/orders` · 2× KeyAll · plus all Prime utilities & bypasses
+- **Perks:** `/kit creator` · Rank Crate access · `/tpahere` *(pull viewers into shoots/events)* · Unlimited `/orders` · 2× KeyAll · plus all Prime utilities & bypasses
 
 ### Partner — Top Creator *(inherits Media)*
 - **Slots:** 10 Homes *(+ colored home names)* · 12 Vaults · 12 Player Warps · 20 AH Listings · Unlimited `/filter`
 - **Daily:** 1× Prime Sellwand *(1.6× · 50 uses)* on every `/daily` *(2.0× wand, `/enchant`, and `/kit primeplus` stay Prime+-exclusive)*
-- **Perks:** Unlimited Flight · `/kit partner` · **3× KeyAll** · Core cooldown & `/msg` toggle bypass · plus `/skull`, `/lore`, `/repair all`, and Prime+ cooldowns/range
+- **Perks:** Unlimited Flight · `/kit partner` · Rank Crate access · **3× KeyAll** · Core cooldown & `/msg` toggle bypass · plus `/skull`, `/lore`, `/repair all`, and Prime+ cooldowns/range
 
 ---
 
